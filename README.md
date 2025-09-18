@@ -24,7 +24,7 @@ module "ou" {
 }
 ```
 
-`root_ou_id` is the root OU id. [Data Source: aws_organizations_organization](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/organizations_organization)can be used to return it.  
+`root_ou_id` is the root OU id. [Data Source: aws_organizations_organization](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/organizations_organization) can be used to return it.  
 
 `organizational_units` is a map of the OUs. As per [service quotas](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_reference_limits.html), these can be nested five deep. 
 
